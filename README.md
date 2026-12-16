@@ -34,6 +34,7 @@ Først klon repo:
 
 1. Last opp index.html support.js, mappene krav og assets til en publiseringstjeneste 
 2. eller kjør NodeJs serveren som en container du bygger i din favourit Hyperskaler eller privatsky.
+3. 
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/RubberD/Kravbank/badge)](https://scorecard.dev/viewer/?uri=github.com/RubberD/Kravbank)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/18245/baseline)](https://www.bestpractices.dev/projects/18245)
